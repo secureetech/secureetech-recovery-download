@@ -5,8 +5,8 @@ Ce dépôt sert uniquement à distribuer l'installateur **signé** de SecureeTec
 
 ➡️ Télécharger la dernière version : https://github.com/secureetech/secureetech-recovery-download/raw/main/telechargement/SecureeTechRecovery-Setup.exe
 
-Page officielle : https://secureetech.com — Assistance : 05 54 54 23 43 (du lundi au vendredi, de 10 h à 17 h).
+Page officielle : https://secureetech.com — Assistance : support@secureetech.com.
 
 Édité par H2OCONSULTING - FZCO, Dubaï, Émirats arabes unis.
 
-Version actuelle : 1.0.4 — SHA-256 : 8c7a0b9bb18f1fab696f597a0f18e8c0971ffde37a7c43cac1e18c0ab94de82f
+Version actuelle : 1.4.0 — SHA-256 : cae5a6bd0c90a393a9f9844341561176c62a178a95b732b25ed4ef23524c3cf5
