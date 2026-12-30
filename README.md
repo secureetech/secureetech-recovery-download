@@ -9,6 +9,6 @@ Ce dépôt sert uniquement à distribuer l'installateur **signé** de SecureeTec
 
 Page officielle : https://secureetech.com — Assistance : support@secureetech.com.
 
-Édité par H2OCONSULTING - FZCO, Dubaï, Émirats arabes unis.
+Édité par H2OCONSULTING - FZCO.
 
-Version actuelle : 1.4.0 — SHA-256 : cae5a6bd0c90a393a9f9844341561176c62a178a95b732b25ed4ef23524c3cf5
+Version actuelle : 1.4.1 — SHA-256 : 0476b770acfad0d300017765f334924bff2e30e8acf17ec1bef11e72930e8f96
