@@ -11,4 +11,4 @@ Page officielle : https://secureetech.com — Assistance : support@secureetech.c
 
 Édité par H2OCONSULTING - FZCO.
 
-Version actuelle : 1.5.1 — SHA-256 : 9400b42e2e61cde19563aaab4c012e5d6f550c4af19449e25445eff4cd547721
+Version actuelle : 1.5.2 (Windows), 1.5.1 (Mac) — SHA-256 (Windows) : 30b6c4d10c581cefd06076937ced70af419e3791b9aedb9fc19da2babf6bac5a
